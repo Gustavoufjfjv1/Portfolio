@@ -664,7 +664,7 @@ h2 span {
     .rodape { padding: 2rem 3%; }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 300px) {
     .formulario-contato {
         grid-template-columns: 1fr;
         gap: 1.5rem;
@@ -735,3 +735,4 @@ h2 span {
     #loading-screen h1 { font-size: 1.5rem; text-align: center; }
 
 }
+
