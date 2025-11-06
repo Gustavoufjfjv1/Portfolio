@@ -670,24 +670,13 @@ h2 span {
         gap: 1.5rem;
     }
 
-    #loading-screen{
-        transform: translate(-100%, 50%);
-        position: absolute;
-        z-index: 9999;
-    }
+	#grid{
+		display: none;
+	}
 
-    #loading-screen h1 {
-        font-size: 2rem;
-        color: var(--cor-principal);
-        text-shadow: 0 0 10px var(--cor-principal);
-        position: absolute;
-    }
-    
-    #loading-screen p {
-        margin-top: 4rem;
-        font-size: 1rem;
-        position: absolute;
-    }
+    #loading-screen{
+        display: none;
+	}
 
     #icone-menu {
         display: block;
@@ -744,4 +733,5 @@ h2 span {
     .sobre-conteudo { flex-direction: column; }
     .habilidades-container { flex-direction: column; }
     #loading-screen h1 { font-size: 1.5rem; text-align: center; }
+
 }
