@@ -1,0 +1,95 @@
+#grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    z-index: 99;
+}
+
+.numerada {
+    background-color: rgb(48, 42, 42);
+    transition: opacity 0.5s ease-in-out;
+    opacity: 1;
+}
+
+.Shrink {
+    opacity: 0;
+}
+
+#um {
+    transition-delay: 0.05s;
+}
+#dois {
+    transition-delay: 0.1s;
+}
+#tres {
+    transition-delay: 0.15s;
+}
+#quatro {
+    transition-delay: 0.2s;
+}
+#cinco {
+    transition-delay: 0.25s;
+}
+#seis {
+    transition-delay: 0.8s;
+}
+#sete {
+    transition-delay: 0.85s;
+}
+#oito {
+    transition-delay: 0.9s;
+}
+#nove {
+    transition-delay: 0.95s;
+}
+#dez {
+    transition-delay: 0.3s;
+}
+#onze {
+    transition-delay: 0.75s;
+}
+#doze {
+    transition-delay: 1.2s;
+}
+#treze {
+    transition-delay: 1.25s;
+}
+#quatorze {
+    transition-delay: 1s;
+}
+#quinze {
+    transition-delay: 0.35s;
+}
+#dezesseis {
+    transition-delay: 0.7s;
+}
+#dezessete {
+    transition-delay: 1.15s;
+}
+#dezoito {
+    transition-delay: 1.1s;
+}
+#dezenove {
+    transition-delay: 1.05s;
+}
+#vinte {
+    transition-delay: 0.4s;
+}
+#vinteum {
+    transition-delay: 0.65s;
+}
+#vintedois {
+    transition-delay: 0.6s;
+}
+#vintetres {
+    transition-delay: 0.55s;
+}
+#vintequatro {
+    transition-delay: 0.5s;
+}
+#vintecinco {
+    transition-delay: 0.45s;
+}

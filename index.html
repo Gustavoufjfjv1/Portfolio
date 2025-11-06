@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gustavo Henrique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+    <input type="checkbox" id="seletor-tema" class="seletor-tema-escondido">
+    <div class="conteudo-pagina">
+        <div id="game-canvas"></div>
+        <div id="grid" onclick="shrink()">
+            <div id="um" class="numerada"></div>
+            <div id="dois" class="numerada"></div>
+            <div id="tres" class="numerada"></div>
+            <div id="quatro" class="numerada"></div>
+            <div id="cinco" class="numerada"></div>
+            <div id="seis" class="numerada"></div>
+            <div id="sete" class="numerada"></div>
+            <div id="oito" class="numerada"></div>
+            <div id="nove" class="numerada"></div>
+            <div id="dez" class="numerada"></div>
+            <div id="onze" class="numerada"></div>
+            <div id="doze" class="numerada"></div>
+            <div id="treze" class="numerada"></div>
+            <div id="quatorze" class="numerada"></div>
+            <div id="quinze" class="numerada"></div>
+            <div id="dezesseis" class="numerada"></div>
+            <div id="dezessete" class="numerada"></div>
+            <div id="dezoito" class="numerada"></div>
+            <div id="dezenove" class="numerada"></div>
+            <div id="vinte" class="numerada"></div>
+            <div id="vinteum" class="numerada"></div>
+            <div id="vintedois" class="numerada"></div>
+            <div id="vintetres" class="numerada"></div>
+            <div id="vintequatro" class="numerada"></div>
+            <div id="vintecinco" class="numerada"></div>
+        </div>
+    <div id="loading-screen">
+        <h1 data-key="loading_titulo">GUSTAVO HENRIQUE'S PORTFOLIO</h1>
+        <p class="blink" data-key="loading_instrucao">PRESS START</p>
+    </div>
+
+    <header class="cabecalho">
+        <div class="menu-navegacao">
+            <nav class="barra-navegacao">
+                <a href="#inicio" class="ativo" data-key="nav_inicio"></a>
+                <a href="#sobre" data-key="nav_sobre"></a>
+                <a href="#habilidades" data-key="nav_habilidades"></a>
+                <a href="#projetos" data-key="nav_projetos"></a>
+                <a href="#contato" data-key="nav_contato"></a>
+            </nav>
+            <div class="cabecalho-direita">
+                <div id="btn-idioma" class="interruptor-idioma">
+                    <div class="circulo-idioma"></div>
+                    <span class="texto-pt">PT</span>
+                    <span class="texto-en">EN</span>
+                </div>
+                <a download="curriculo-gustavo-henrique.pdf" href="Gustavo_Henrique_Reis_Meireles.pdf" class="btn btn-curriculo" data-key="botao_curriculo"></a>
+                <label for="seletor-tema">
+                    <i class="fa-solid fa-moon" id="icone-tema"></i>
+                </label>
+            </div>
+        </div>
+        <i class="fa-solid fa-bars" id="icone-menu"></i>
+    </header>
+
+    <main>
+        <section id="inicio" class="secao">
+            <canvas></canvas>
+            <div class="conteudo">
+                <h1><span data-key="inicio_saudacao"></span> <strong>Gustavo Henrique</strong></h1>
+                <h3><span data-key="inicio_intro_profissao"></span> <span class="texto-alternado"></span></h3>
+                <p data-key="inicio_boas_vindas"></p>
+                <div class="botoes">
+                    <a href="#projetos" class="btn" data-key="inicio_botao_projetos"></a>
+                    <a href="https://github.com/Gustavoufjfjv1" target="_blank" class="btn">GitHub <i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao secao-escura">
+            <div class="conteudo sobre-conteudo">
+                <div class="sobre-texto">
+                    <h2 data-key="sobre_titulo"></h2>
+                    <p data-key="sobre_p1"></p>
+                    <p data-key="sobre_p2"></p>
+                </div>
+                <div class="sobre-imagem">
+                    <img src="foto.jpeg">
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="secao">
+            <div class="code-container">
+                <div id="matrix-code"></div>
+              </div>
+            <div class="conteudo">
+                <h2 data-key="habilidades_titulo"></h2>
+                <div class="habilidades-container">
+                    <div class="habilidades-categoria">
+                        <h3 class="habilidades-subtitulo" data-key="habilidades_hard_titulo"></h3>
+                        <div class="habilidades-grid">
+                            <div class="habilidade-item"> <i class="fa-brands fa-html5"></i> <span>HTML5</span> </div>
+                            <div class="habilidade-item"> <i class="fa-brands fa-css3-alt"></i> <span>CSS3</span> </div>
+                            <div class="habilidade-item"> <i class="fa-brands fa-js"></i> <span>JavaScript</span> </div>
+                            <div class="habilidade-item"> <i class="fa-solid fa-database"></i> <span>MySQL</span> </div>
+                            <div class="habilidade-item"> <i class="fa-brands fa-node-js"></i> <span>Node.js</span> </div>
+                            <div class="habilidade-item"> <i class="fa-solid fa-code"></i> <span>C#</span> </div>
+                            <div class="habilidade-item"> <i class="fa-brands fa-python"></i> <span>Python</span> </div>
+                            <div class="habilidade-item"> <i class="fa-solid fa-robot"></i> <span>IA</span> </div>
+                        </div>
+                    </div>
+                    <div class="habilidades-categoria" id="soft-skills">
+                        <h3 class="habilidades-subtitulo" data-key="habilidades_soft_titulo"></h3>
+                        <div class="habilidades-grid">
+                            <div class="habilidade-item">
+                                <i class="fa-solid fa-comments"></i>
+                                <span data-key="habilidade_comunicacao"></span>
+                            </div>
+                            <div class="habilidade-item">
+                                <i class="fa-solid fa-users"></i>
+                                <span data-key="habilidade_trabalho_equipe"></span>
+                            </div>
+                            <div class="habilidade-item">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                <span data-key="habilidade_resolucao_problemas"></span>
+                            </div>
+                            <div class="habilidade-item">
+                                <i class="fa-solid fa-brain"></i>
+                                <span data-key="habilidade_pensamento_critico"></span>
+                            </div>
+                            <div class="habilidade-item"> <i class="fa-solid fa-rocket"></i> <span data-key="habilidade_proatividade"></span> </div>
+                            <div class="habilidade-item">
+                                <i class="fa-solid fa-book-open-reader"></i>
+                                <span data-key="habilidade_vontade_aprender"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="secao secao-escura">
+            <div class="conteudo">
+                <h2 data-key="projetos_titulo"></h2>
+                <div class="projetos-grid">
+                    <div class="projeto-cartao">
+                        <img src="image.png">
+                        <h3 data-key="projeto1_titulo"></h3>
+                        <p data-key="projeto1_descricao"></p>
+                        <div class="projeto-links">
+                            <a href="https://imersaoaluradadospython-rdqkxs64euh8gen3ktuzdx.streamlit.app/" target="_blank" data-key="projeto_link_demo" class="btn"></a>
+                            <a href="https://github.com/Gustavoufjfjv1/Dataframe_Area_Dados" target="_blank" data-key="projeto_link_repo" class="btn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato" class="rodape">
+        <h2 data-key="contato_titulo"></h2>
+        <p data-key="contato_p1"></p>
+        <form action="#" class="formulario-contato">
+            <div class="campo-formulario">
+                <input type="text" id="nome" placeholder=" " required>
+                <label for="nome" data-key="contato_form_nome_label"></label>
+            </div>
+            <div class="campo-formulario">
+                <input type="tel" id="telefone" placeholder=" " required>
+                <label for="telefone" data-key="contato_form_telefone_label"></label>
+            </div>
+            <div class="campo-formulario campo-full">
+                <input type="email" id="email" placeholder=" " required>
+                <label for="email" data-key="contato_form_email_label"></label>
+            </div>
+            <div class="campo-formulario campo-full">
+                <textarea id="mensagem" placeholder=" " required></textarea>
+                <label for="mensagem" data-key="contato_form_mensagem_label"></label>
+            </div>
+            <button type="submit" class="btn" data-key="contato_form_botao_enviar"></button>
+        </form>
+        <p><strong>Email:</strong> gustavohenriquereismeireles@gmail.com</p>
+        <div class="links-sociais">
+            <a href="https://github.com/Gustavoufjfjv1" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/gustavo-henrique-reis-meireles/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <p class="direitos-autorais"><span data-key="rodape_direitos_autorais"></span></p>
+    </footer>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+    <script src="tetris.js"></script>
+
+</body>
+</html>
